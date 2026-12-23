@@ -71,15 +71,14 @@ h2{font-weight:500;font-size:clamp(25px,2.2vw,32px);line-height:1.15;letter-spac
 @media(hover:hover){.reel a:hover .tile img{transform:translateY(-6px)}}
 .lead{font-size:clamp(18px,1.45vw,21px);line-height:1.5;max-width:35em;margin-top:16px}
 
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,72px);margin-top:clamp(48px,6vw,80px)}
-.cols h3,.how h3.t{font-weight:500;margin-bottom:12px}
-.cols li{border-top:1px solid var(--line);padding:12px 0}
-.cols .job{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px}
-.how{margin-top:clamp(64px,8vw,112px)}
-.how ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(38px,4.4vw,60px) clamp(40px,5vw,72px);margin-top:clamp(28px,3.4vw,48px)}
-.how li{display:grid;grid-template-columns:26px minmax(0,1fr)}
-.how li h4{margin:0 0 6px;font:500 19px/1.35 Aspekta,Helvetica,Arial,sans-serif;letter-spacing:-.01em}
-.how li p{max-width:35em}.how li>span{color:var(--soft);line-height:26px}
+.bio>*{max-width:660px}.js #sobre h2{font-size:16px;line-height:1.5;letter-spacing:0;color:var(--soft);font-weight:400;margin-bottom:10px}
+.bio>p{text-wrap:pretty;font-size:18px;line-height:1.6;color:#4c4f57}.bio>p+p{margin-top:22px}.bio>p a{color:var(--ink)}
+.cub{transition:color .25s ease;cursor:default}.cub:hover,.cub:active{color:#d92b1c}.bio>.open{max-width:860px;text-wrap:balance;font-weight:500;font-size:clamp(23px,2.05vw,29px);line-height:1.24;letter-spacing:-.02em;color:var(--ink)}.bio>.open+p{margin-top:36px}
+.card{margin-top:52px;border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 14px 40px -26px rgba(20,25,50,.35)}
+.tb{display:flex;gap:4px;margin-bottom:12px}.tb button{min-height:44px;padding:0 15px;border-radius:6px;color:var(--soft);font-weight:500;white-space:nowrap}.tb button:hover{color:var(--ink)}.tb [aria-selected=true]{background:#f1f2f5;color:var(--ink)}
+.card ul{display:grid;gap:4px}.card li{display:flex;gap:14px;align-items:flex-start;background:#f6f7f9;border-radius:4px;padding:13px 16px}.card li>div{flex:1}.card b{display:block;font-weight:500}.card p{font-size:15.5px;line-height:1.5}.card small{font-size:15px;color:var(--soft);white-space:nowrap;line-height:24px}
+.card i{flex:none;display:grid;place-items:center;width:30px;height:30px;margin:-3px 0 0 -4px;background:#fff;border-radius:4px;font-style:normal;font-size:14px;color:var(--soft)}
+@media(max-width:640px){.card{padding:8px}.tb{flex-wrap:wrap}.tb button{padding:0 12px;font-size:15px}.card li{padding:12px 13px}}
 footer{margin-top:clamp(96px,12vw,170px)}
 .ic{width:17px;height:17px;flex:none}.side .ct a{gap:10px;min-height:36px}.btn{gap:10px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:1px solid var(--ink);border-radius:6px;font-weight:500;transition:background .15s,color .15s,border-color .15s}.btn.dark,.btn:hover{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--blue);border-color:var(--blue)}.adr{overflow-wrap:anywhere}.adr button{min-height:32px;margin-left:8px}
@@ -95,7 +94,7 @@ main{padding-top:64px}
 @media(max-width:640px){
 .side nav{gap:13px;font-size:15px}.side .nm span{display:none}
 .two{grid-template-columns:minmax(0,1fr);gap:52px}.shot.sas{aspect-ratio:auto;padding:6% 5%}.shot.sas>img{width:100%;border-radius:6px}.sas>span{margin-top:-2%}.sas span img{width:44%;border-radius:10px}.two .shot img{width:150%}.posts{padding:7% 5%}
-.meta,.cols,.how ol{grid-template-columns:minmax(0,1fr)}
+.meta{grid-template-columns:minmax(0,1fr)}
 .shot{aspect-ratio:4/3;padding:9% 0 0 8%}.shot img{width:150%;border-radius:6px 0 0 0}
 .row,.texts a.row{grid-template-columns:minmax(0,1fr)}
 
@@ -152,34 +151,36 @@ main{padding-top:64px}
 <p class="bl"><a class="u" href="https://www.behance.net/gallery/238598855/ESTUDO-Portfolio-de-Design-Editorial" target="_blank" rel="noopener" data-en="See the full study on Behance">Ver o estudo completo no Behance</a></p></div>
 </section>
 
-<section id="sobre">
-<h2 data-en="I’m from Cubatão, on the coast of São Paulo. From here I work with people from all over, in Portuguese, English and Spanish.">Sou de Cubatão, na Baixada Santista. Daqui, trabalho com gente de vários lugares, em português, inglês e espanhol.</h2>
-<div class="cols">
-<div><h3 data-en="Where I’ve been">Por onde passei</h3><ul>
-<li><p>WriteChoice</p><p class="job soft"><span data-en="Technical writer">Redatora técnica</span><span>2026</span></p></li>
-<li><p>SAS Brasil</p><p class="job soft"><span data-en="Communications assistant">Assistente de comunicação</span><span>2026</span></p></li>
-<li><p>Paragon One</p><p class="job soft"><span data-en="Communications intern">Estagiária de comunicação</span><span data-en="2025 to 2026">2025 a 2026</span></p></li>
-<li><p>Beta-i Brasil</p><p class="job soft"><span data-en="Communications intern">Estagiária de comunicação</span><span>2025</span></p></li>
-<li><p>E-TRUST</p><p class="job soft"><span data-en="Communications intern, assigned to Laureate">Estagiária de comunicação, alocada na Laureate</span><span data-en="2024 to 2025">2024 a 2025</span></p></li>
-<li><p>ahgas tecnologia</p><p class="job soft"><span data-en="Communications intern">Estagiária de comunicação</span><span>2023</span></p></li>
-</ul></div>
-<div><h3 data-en="How I can help">No que posso ajudar</h3><ul>
-<li><p data-en="Technical writing">Redação técnica</p><p class="soft" data-en="API, SDK, manuals and guides">API, SDK, manuais e guias</p></li>
-<li><p data-en="Translation">Tradução</p><p class="soft" data-en="Portuguese, English and Spanish">Português, inglês e espanhol</p></li>
-<li><p data-en="Criticism and essays">Crítica e ensaio</p><p class="soft" data-en="Music, politics and platforms">Música, política e plataformas</p></li>
-<li><p data-en="Communications">Comunicação</p><p class="soft" data-en="Email, copy, social media and design">E-mail, copy, redes sociais e design</p></li>
-<li><p data-en="Page design in code">Visual de páginas em código</p><p class="soft">React, GitHub</p></li>
-<li><p data-en="AI inside repositories">IA dentro de repositórios</p><p class="soft" data-en="Claude skills and hooks">Skills e hooks no Claude</p></li>
+<section id="sobre"><div class="bio">
+<h2 data-en="About">Sobre</h2>
+<p class="open"><span data-en="Hi, I’m Gabriela, from ">Oi, sou a Gabriela, de </span><span class="cub">Cubatão</span><span data-en=", in Brazil, land of the scarlet ibis, which I see far more often now than when I was a child!">, terra do guará⁠-⁠vermelho, que hoje vejo muito mais do que quando era criança!</span></p>
+<p data-en="I’ve always liked words that end up somewhere, so much so that in 2018 I reached the state level of an international letter-writing contest by writing as a letter travelling through time (yes, I committed to the bit!).">Sempre gostei de palavra que vai parar em algum lugar, tanto que em 2018 cheguei à fase estadual de um concurso internacional de cartas escrevendo como se eu fosse uma carta viajando no tempo (sim, eu me comprometi com o personagem!).</p>
+<p><span data-en="Right now I work as a writer (a technical one too!), after a few years of editing, fact-checking, translating between Portuguese, English and Spanish. The rest of the time I write music criticism for ">Hoje trabalho como redatora (técnica também!), depois de uns anos editando, checando fatos, traduzindo entre português, inglês e espanhol. No resto do tempo escrevo crítica musical no </span><a class="u" href="https://difonia.com.br/" target="_blank" rel="noopener">Portal Difonia</a><span data-en=", political pieces for ">, textos sobre política no </span><a class="u" href="https://everythingispolitical.com/" target="_blank" rel="noopener">Everything is Political</a><span data-en=", plus a Substack where I post whatever I feel like! I also have pieces coming out in ">, além de um Substack onde publico o que me der na telha! Também tenho textos para sair na </span><a class="u" href="https://www.mudroommag.com/" target="_blank" rel="noopener">MudRoom</a><span data-en=" and "> e na </span><a class="u" href="https://www.iontasmagazine.com/" target="_blank" rel="noopener">IONTAS</a><span data-en=", which makes me ridiculously happy.">, o que me deixa felicíssima.</span></p>
+<div class="card"><div class="tb" role="tablist" aria-label="Sobre mim">
+<button role="tab" id="b0" aria-controls="c0" aria-selected="true" data-en="Where I’ve been">Por onde passei</button><button role="tab" id="b1" aria-controls="c1" aria-selected="false" tabindex="-1" data-en="How I can help">No que posso ajudar</button><button role="tab" id="b2" aria-controls="c2" aria-selected="false" tabindex="-1" data-en="How I work">Como eu trabalho</button></div>
+<ul id="c0" role="tabpanel" aria-labelledby="b0">
+<li><div><b>WriteChoice</b><p class="soft"><span data-en="Technical writer">Redatora técnica</span></p></div><small><span>2026</span></small></li>
+<li><div><b>SAS Brasil</b><p class="soft"><span data-en="Communications assistant">Assistente de comunicação</span></p></div><small><span>2026</span></small></li>
+<li><div><b>Paragon One</b><p class="soft"><span data-en="Communications intern">Estagiária de comunicação</span></p></div><small><span data-en="2025 to 2026">2025 a 2026</span></small></li>
+<li><div><b>Beta-i Brasil</b><p class="soft"><span data-en="Communications intern">Estagiária de comunicação</span></p></div><small><span>2025</span></small></li>
+<li><div><b>E-TRUST</b><p class="soft"><span data-en="Communications intern">Estagiária de comunicação</span></p></div><small><span data-en="2024 to 2025">2024 a 2025</span></small></li>
+<li><div><b>ahgas tecnologia</b><p class="soft"><span data-en="Communications intern">Estagiária de comunicação</span></p></div><small><span>2023</span></small></li>
+</ul>
+<ul id="c1" role="tabpanel" aria-labelledby="b1" hidden>
+<li><div><b data-en="Technical writing">Redação técnica</b><p class="soft" data-en="API, SDK, manuals and guides">API, SDK, manuais e guias</p></div></li>
+<li><div><b data-en="Translation">Tradução</b><p class="soft" data-en="Portuguese, English and Spanish">Português, inglês e espanhol</p></div></li>
+<li><div><b data-en="Criticism and essays">Crítica e ensaio</b><p class="soft" data-en="Music, politics and platforms">Música, política e plataformas</p></div></li>
+<li><div><b data-en="Communications">Comunicação</b><p class="soft" data-en="Email, copy, social media and design">E-mail, copy, redes sociais e design</p></div></li>
+<li><div><b data-en="Page design in code">Visual de páginas em código</b><p class="soft">React, GitHub</p></div></li>
+<li><div><b data-en="AI inside repositories">IA dentro de repositórios</b><p class="soft" data-en="Claude skills and hooks">Skills e hooks no Claude</p></div></li>
+</ul>
+<ul id="c2" role="tabpanel" aria-labelledby="b2" hidden>
+<li><i>1</i><div><b data-en="I like to listen first.">Gosto de ouvir primeiro.</b><p class="soft" data-en="Everything I write starts with a conversation. I want to know who will read it and what they need. At WriteChoice, that meant chatting with the client, the CEO and the team lead.">Todo texto meu começa com uma conversa. Quero saber quem vai ler e do que essa pessoa precisa. Na WriteChoice, isso era papo com o cliente, o CEO e o lead do time.</p></div></li>
+<li><i>2</i><div><b data-en="Then I tidy things up.">Depois, vou arrumando.</b><p class="soft" data-en="I gather the ideas, see what can be left out and look for an order that reads well.">Junto as ideias, vejo o que pode ficar de fora e procuro uma ordem boa de ler.</p></div></li>
+<li><i>3</i><div><b data-en="I write with the reader in mind.">Escrevo pensando em quem lê.</b><p class="soft" data-en="An accounting guide needs one tone, an invitation to volunteers needs another. I keep adjusting until it sounds natural to the reader.">Um guia de contabilidade pede um tom, um convite para voluntários pede outro. Vou ajustando até soar natural para quem lê.</p></div></li>
+<li><i>4</i><div><b data-en="I count on AI as an ally.">Tenho a IA como aliada.</b><p class="soft" data-en="Claude and Claude Code have been part of my routine and still are, and I also use Codex, ChatGPT and Gemini. For anything repetitive, I build skills. What matters most to me is keeping the direction, and that stays human.">Claude e Claude Code fizeram e fazem parte da minha rotina, e também uso Codex, ChatGPT e Gemini. Para o que se repete, crio skills. O principal, para mim, é não perder o norte, e ele continua sendo humano.</p></div></li>
 </ul></div>
 </div>
-
-<div class="how"><h2 data-en="A little about how I work">Um pouco de como eu trabalho</h2>
-<ol>
-<li><span>1</span><div><h4 data-en="I like to listen first.">Gosto de ouvir primeiro.</h4><p class="soft" data-en="Everything I write starts with a conversation. I want to know who will read it and what they need. At WriteChoice, that meant chatting with the client, the CEO and the team lead.">Todo texto meu começa com uma conversa. Quero saber quem vai ler e do que essa pessoa precisa. Na WriteChoice, isso era papo com o cliente, o CEO e o lead do time.</p></div></li>
-<li><span>2</span><div><h4 data-en="Then I tidy things up.">Depois, vou arrumando.</h4><p class="soft" data-en="I gather the ideas, see what can be left out and look for an order that reads well.">Junto as ideias, vejo o que pode ficar de fora e procuro uma ordem boa de ler.</p></div></li>
-<li><span>3</span><div><h4 data-en="I write with the reader in mind.">Escrevo pensando em quem lê.</h4><p class="soft" data-en="An accounting guide needs one tone, an invitation to volunteers needs another. I keep adjusting until it sounds natural to the reader.">Um guia de contabilidade pede um tom, um convite para voluntários pede outro. Vou ajustando até soar natural para quem lê.</p></div></li>
-<li><span>4</span><div><h4 data-en="I count on AI as an ally.">Tenho a IA como aliada.</h4><p class="soft" data-en="Claude and Claude Code have been part of my routine and still are, and I also use Codex, ChatGPT and Gemini. For anything repetitive, I build skills. What matters most to me is keeping the direction, and that stays human.">Claude e Claude Code fizeram e fazem parte da minha rotina, e também uso Codex, ChatGPT e Gemini. Para o que se repete, crio skills. O principal, para mim, é não perder o norte, e ele continua sendo humano.</p></div></li>
-</ol></div>
 </section>
 
 <footer id="contato"><p class="big" data-en="Shall we talk?">Vamos conversar?</p>
@@ -203,6 +204,8 @@ $('#reel').innerHTML=X.filter(x=>!x[4]).map(li).join('');$('#reel2').innerHTML=X
 $$('[data-en]').forEach(e=>e.dataset.pt=e.textContent);
 $('.lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'pt-BR';$$('[data-en]').forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);const b=$('.lang');b.textContent=en?'PT':'EN';b.lang=en?'pt-BR':'en';draw()};
 $('#copy').onclick=async()=>{const b=$('#copy');let ok=true;try{await navigator.clipboard.writeText('gabrielacastrocaligares@gmail.com')}catch{ok=false}b.textContent=ok?(en?'Copied':'Copiado'):(en?'Select it above':'Selecione o endereço');setTimeout(()=>b.textContent=en?b.dataset.en:b.dataset.pt,2500)};
+const tb=i=>[0,1,2].forEach(j=>{const b=$('#b'+j);b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;$('#c'+j).hidden=j!==i});[0,1,2].forEach(i=>$('#b'+i).onclick=()=>tb(i));
+$('.tb').onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?2:0;if(!d)return;e.preventDefault();const n=(+document.activeElement.id[1]+d)%3;tb(n);$('#b'+n).focus()};
 const V=['trabalhos','textos','sobre'],nav=$$('nav a');let view='';
 const go=(v,push)=>{if(!V.includes(v))v=V[0];if(push&&v!==view)try{history.pushState(null,'','#'+v)}catch{}
 view=v;V.forEach(x=>$('#'+x).hidden=x!==v);$('#h1').hidden=v!==V[0];nav.forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo({top:0,behavior:'instant'})};
